@@ -1,0 +1,1 @@
+Built a responsive food-ordering web app with secure Firebase authentication, a cart system using Context API, real-time order storage via Firestore, and an animated order-confirmation flow. Implemented order tracking, protected routes, and a modern UI with Tailwind CSS for a smooth and user-friendly experience.
